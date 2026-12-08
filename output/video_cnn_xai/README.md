@@ -7,7 +7,7 @@
 - **Total Papers**: 299
 - **Core Papers**: 96
 - **Strongly Related**: 203
-- **Last Updated**: 2026-12-07 04:53:03
+- **Last Updated**: 2026-12-08 08:49:37
 
 ## 🔥 Latest Core Papers
 
@@ -161,7 +161,7 @@
 | 📎 | [PDZSeg: Adapting the Foundation Model for Dissecti](http://arxiv.org/abs/2411.18169v1) | Purpose: Endoscopic surgical environments present challenges for disse | 3.0 |
 | 📎 | [Learning Self-Supervised Audio-Visual Representati](http://arxiv.org/abs/2412.07406v1) | We propose a novel self-supervised approach for learning audio and vis | 3.0 |
 | 📎 | [PruneVid: Visual Token Pruning for Efficient Video](http://arxiv.org/abs/2412.16117v1) | In this paper, we introduce PruneVid, a visual token pruning method de | 2.97 |
-| 📎 | [Benign Overfitting in Token Selection of Attention](http://arxiv.org/abs/2409.17625v3) | Attention mechanism is a fundamental component of the transformer mode | 2.83 |
+| 📎 | [Benign Overfitting in Token Selection of Attention](http://arxiv.org/abs/2409.17625v4) | Attention mechanism is a fundamental component of the transformer mode | 2.83 |
 | 📎 | [Hybrid deep learning-based strategy for the hepato](http://arxiv.org/abs/2412.03084v2) | Hepatocellular carcinoma (HCC) is a common type of liver cancer whose  | 2.8 |
 | 📎 | [Multi-Class Abnormality Classification Task in Vid](http://arxiv.org/abs/2410.19973v3) | In this work for Capsule Vision Challenge 2024, we addressed the chall | 2.8 |
 | 📎 | [SFMViT: SlowFast Meet ViT in Chaotic World](http://arxiv.org/abs/2404.16609v2) | The task of spatiotemporal action localization in chaotic scenes is a  | 2.8 |
