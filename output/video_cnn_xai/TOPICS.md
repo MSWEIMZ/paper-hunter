@@ -97,7 +97,7 @@
 - [Brain Effective Connectivity Estimation via Fourier Spatiote](http://arxiv.org/abs/2503.11283v1)
 - [Region-Aware Multimodal Large Language Model via SlowFast To](http://arxiv.org/abs/2506.23102v3)
 - [Advanced Gesture Recognition for Autism Spectrum Disorder De](http://arxiv.org/abs/2410.09339v3)
-- [Hybrid deep learning-based strategy for the hepatocellular c](http://arxiv.org/abs/2412.03084v2)
+- [Multi-Class Abnormality Classification Task in Video Capsule](http://arxiv.org/abs/2410.19973v3)
 - ... 还有 13 篇
 
 ## Robotics (机器人学) - 13 篇
