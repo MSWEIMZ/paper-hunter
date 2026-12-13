@@ -7,7 +7,7 @@
 - **Total Papers**: 299
 - **Core Papers**: 96
 - **Strongly Related**: 203
-- **Last Updated**: 2026-12-12 12:40:30
+- **Last Updated**: 2026-12-13 10:30:34
 
 ## 🔥 Latest Core Papers
 
