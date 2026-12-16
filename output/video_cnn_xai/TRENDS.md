@@ -1,6 +1,6 @@
 # 📈 论文趋势报告
 
-> 生成时间: 2026-12-15 17:16:34
+> 生成时间: 2026-12-16 10:26:56
 
 ## 📅 年度统计
 
@@ -41,8 +41,8 @@
 | deep_learning | 132 |
 | survey_benchmark | 120 |
 | interpretability | 116 |
-| reinforcement_learning | 100 |
-| optimization | 68 |
+| reinforcement_learning | 99 |
+| optimization | 67 |
 | generative_models | 55 |
 | multimodal | 55 |
 | medical_ai | 18 |

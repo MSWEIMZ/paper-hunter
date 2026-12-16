@@ -9,7 +9,7 @@
 ### 3. [Enhancing Video Understanding: Deep Neural Networks for Spatiotemporal Analysis](http://arxiv.org/abs/2502.07277v1)
 **作者**: Amir Hosein Fadaei, Mohammad-Reza A. Dehaqani | **综合分**: 3.76 | **新颖性**: 0.8 | **影响力**: 0.0 | **热度**: 0.0
 
-### 4. [Token Merging via Spatiotemporal Information Mining for Surgical Video Understanding](http://arxiv.org/abs/2509.23672v1)
+### 4. [Token Merging via Spatiotemporal Information Mining for Surgical Video Understanding](http://arxiv.org/abs/2509.23672v2)
 **作者**: Xixi Jiang, Chen Yang+ | **综合分**: 3.76 | **新颖性**: 0.8 | **影响力**: 0.0 | **热度**: 0.0
 
 ### 5. [Video Understanding: From Geometry and Semantics to Unified Models](http://arxiv.org/abs/2603.17840v1)

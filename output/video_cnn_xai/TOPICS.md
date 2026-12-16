@@ -50,7 +50,7 @@
 - [The Explainability Illusion: Must ViTs Exhibit Patch-Decodin](http://arxiv.org/abs/2610.25289v1)
 - ... 还有 111 篇
 
-## Reinforcement Learning (强化学习) - 100 篇
+## Reinforcement Learning (强化学习) - 99 篇
 > 强化学习相关
 
 - [Video Understanding: From Geometry and Semantics to Unified ](http://arxiv.org/abs/2603.17840v1)
@@ -58,9 +58,9 @@
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
 - [Malware Classification using Diluted Convolutional Neural Ne](http://arxiv.org/abs/2601.09933v1)
 - [EvoGround: Self-Evolving Video Agents for Video Temporal Gro](http://arxiv.org/abs/2605.13803v1)
-- ... 还有 95 篇
+- ... 还有 94 篇
 
-## Optimization (优化) - 68 篇
+## Optimization (优化) - 67 篇
 > 模型优化、压缩、加速
 
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
@@ -68,7 +68,7 @@
 - [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1)
 - [Interior interpretability with attention rollout: contractio](http://arxiv.org/abs/2607.22367v1)
 - [Applied Explainability for Large Language Models: A Comparat](http://arxiv.org/abs/2604.15371v1)
-- ... 还有 63 篇
+- ... 还有 62 篇
 
 ## Generative Models (生成模型) - 55 篇
 > 生成对抗网络、变分自编码器、扩散模型等

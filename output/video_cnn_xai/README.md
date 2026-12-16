@@ -7,7 +7,7 @@
 - **Total Papers**: 299
 - **Core Papers**: 96
 - **Strongly Related**: 203
-- **Last Updated**: 2026-12-15 17:16:34
+- **Last Updated**: 2026-12-16 10:26:56
 
 ## 🔥 Latest Core Papers
 
@@ -18,7 +18,7 @@
 | 2026 | [Video-Oasis: Rethinking Evaluation of Video Understanding](http://arxiv.org/abs/2603.29616v2) | The inherent complexity of video understanding makes it difficult to determine w | Geuntaek Lim, Sungjune Park+ | 4.3 |
 | 2025 | [Video-CoT: A Comprehensive Dataset for Spatiotemporal Unders](http://arxiv.org/abs/2506.08817v3) | Video content comprehension is essential for various applications, ranging from  | Shuyi Zhang, Xiaoshuai Hao+ | 5.4 |
 | 2025 | [Enhancing Video Understanding: Deep Neural Networks for Spat](http://arxiv.org/abs/2502.07277v1) | It's no secret that video has become the primary way we share information online | Amir Hosein Fadaei, Mohammad-Reza A. Dehaqani | 5.4 |
-| 2025 | [Token Merging via Spatiotemporal Information Mining for Surg](http://arxiv.org/abs/2509.23672v1) | Vision Transformer models have shown impressive effectiveness in the surgical vi | Xixi Jiang, Chen Yang+ | 5.4 |
+| 2025 | [Token Merging via Spatiotemporal Information Mining for Surg](http://arxiv.org/abs/2509.23672v2) | Vision Transformer models have shown impressive effectiveness in surgical video  | Xixi Jiang, Chen Yang+ | 5.4 |
 | 2025 | [V-STaR: Benchmarking Video-LLMs on Video Spatio-Temporal Rea](http://arxiv.org/abs/2503.11495v1) | Human processes video reasoning in a sequential spatio-temporal reasoning logic, | Zixu Cheng, Jian Hu+ | 5.2 |
 | 2025 | [Towards Video Thinking Test: A Holistic Benchmark for Advanc](http://arxiv.org/abs/2507.15028v1) | Human intelligence requires correctness and robustness, with the former being fo | Yuanhan Zhang, Yunice Chew+ | 5.1 |
 | 2025 | [Harnessing Synthetic Preference Data for Enhancing Temporal ](http://arxiv.org/abs/2510.03955v1) | While Video Large Language Models (Video-LLMs) have demonstrated remarkable perf | Sameep Vani, Shreyas Jena+ | 4.6 |
@@ -77,7 +77,7 @@
 |------|------|------|------|
 | 🔥 | [Video-CoT: A Comprehensive Dataset for Spatiotempo](http://arxiv.org/abs/2506.08817v3) | Video content comprehension is essential for various applications, ran | 5.4 |
 | 🔥 | [Enhancing Video Understanding: Deep Neural Network](http://arxiv.org/abs/2502.07277v1) | It's no secret that video has become the primary way we share informat | 5.4 |
-| 🔥 | [Token Merging via Spatiotemporal Information Minin](http://arxiv.org/abs/2509.23672v1) | Vision Transformer models have shown impressive effectiveness in the s | 5.4 |
+| 🔥 | [Token Merging via Spatiotemporal Information Minin](http://arxiv.org/abs/2509.23672v2) | Vision Transformer models have shown impressive effectiveness in surgi | 5.4 |
 | 🔥 | [V-STaR: Benchmarking Video-LLMs on Video Spatio-Te](http://arxiv.org/abs/2503.11495v1) | Human processes video reasoning in a sequential spatio-temporal reason | 5.2 |
 | 🔥 | [Towards Video Thinking Test: A Holistic Benchmark ](http://arxiv.org/abs/2507.15028v1) | Human intelligence requires correctness and robustness, with the forme | 5.1 |
 | 🔥 | [Harnessing Synthetic Preference Data for Enhancing](http://arxiv.org/abs/2510.03955v1) | While Video Large Language Models (Video-LLMs) have demonstrated remar | 4.6 |
