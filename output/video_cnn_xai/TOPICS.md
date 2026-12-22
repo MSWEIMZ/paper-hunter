@@ -10,7 +10,7 @@
 - [Malware Classification using Diluted Convolutional Neural Ne](http://arxiv.org/abs/2601.09933v1)
 - ... 还有 225 篇
 
-## Natural Language Processing (自然语言处理) - 136 篇
+## Natural Language Processing (自然语言处理) - 137 篇
 > 自然语言处理相关
 
 - [Video Understanding: From Geometry and Semantics to Unified ](http://arxiv.org/abs/2603.17840v1)
@@ -18,7 +18,7 @@
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
 - [Causal Physics Steering in Video World Models via Concept Ac](http://arxiv.org/abs/2605.24322v1)
 - [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1)
-- ... 还有 131 篇
+- ... 还有 132 篇
 
 ## Deep Learning (深度学习) - 132 篇
 > 深度学习基础方法
@@ -30,7 +30,7 @@
 - [HuC-VideoMAE: Human-Centric Video Masked Autoencoding from s](http://arxiv.org/abs/2610.08433v1)
 - ... 还有 127 篇
 
-## Survey & Benchmark (综述与基准) - 120 篇
+## Survey & Benchmark (综述与基准) - 121 篇
 > 综述论文与基准测试
 
 - [Video Understanding: From Geometry and Semantics to Unified ](http://arxiv.org/abs/2603.17840v1)
@@ -38,7 +38,7 @@
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
 - [EvoGround: Self-Evolving Video Agents for Video Temporal Gro](http://arxiv.org/abs/2605.13803v1)
 - [Grounding with Confidence: Controllable Generative Video Tem](http://arxiv.org/abs/2609.39883v4)
-- ... 还有 115 篇
+- ... 还有 116 篇
 
 ## Interpretability (可解释性) - 116 篇
 > 模型可解释性与可视化
@@ -50,7 +50,7 @@
 - [The Explainability Illusion: Must ViTs Exhibit Patch-Decodin](http://arxiv.org/abs/2610.25289v1)
 - ... 还有 111 篇
 
-## Reinforcement Learning (强化学习) - 99 篇
+## Reinforcement Learning (强化学习) - 100 篇
 > 强化学习相关
 
 - [Video Understanding: From Geometry and Semantics to Unified ](http://arxiv.org/abs/2603.17840v1)
@@ -58,9 +58,9 @@
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
 - [Malware Classification using Diluted Convolutional Neural Ne](http://arxiv.org/abs/2601.09933v1)
 - [EvoGround: Self-Evolving Video Agents for Video Temporal Gro](http://arxiv.org/abs/2605.13803v1)
-- ... 还有 94 篇
+- ... 还有 95 篇
 
-## Optimization (优化) - 67 篇
+## Optimization (优化) - 68 篇
 > 模型优化、压缩、加速
 
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
@@ -68,7 +68,7 @@
 - [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1)
 - [Interior interpretability with attention rollout: contractio](http://arxiv.org/abs/2607.22367v1)
 - [Applied Explainability for Large Language Models: A Comparat](http://arxiv.org/abs/2604.15371v1)
-- ... 还有 62 篇
+- ... 还有 63 篇
 
 ## Generative Models (生成模型) - 55 篇
 > 生成对抗网络、变分自编码器、扩散模型等
