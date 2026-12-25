@@ -1,6 +1,6 @@
 # 📈 论文趋势报告
 
-> 生成时间: 2026-12-24 03:53:17
+> 生成时间: 2026-12-25 03:38:36
 
 ## 📅 年度统计
 
@@ -17,7 +17,7 @@
 | 2023 | 26 | 📉 -13% |
 | 2024 | 42 | 📈 +62% |
 | 2025 | 46 | ➡️ 持平 |
-| 2026 | 26 | 📉 -43% |
+| 2026 | 28 | 📉 -39% |
 
 ## 📊 季度趋势（最近 8 个季度）
 
@@ -28,21 +28,21 @@
 | 2025 Q3 | 8 |
 | 2025 Q4 | 11 |
 | 2026 Q1 | 6 |
-| 2026 Q2 | 8 |
+| 2026 Q2 | 9 |
 | 2026 Q3 | 7 |
-| 2026 Q4 | 5 |
+| 2026 Q4 | 6 |
 
 ## 🔥 热门主题 Top 10
 
 | 主题 | 论文数 |
 |------|--------|
-| computer_vision | 230 |
-| nlp | 137 |
-| deep_learning | 132 |
-| survey_benchmark | 121 |
-| interpretability | 116 |
-| reinforcement_learning | 100 |
-| optimization | 68 |
-| generative_models | 55 |
+| computer_vision | 232 |
+| nlp | 138 |
+| deep_learning | 133 |
+| survey_benchmark | 123 |
+| interpretability | 117 |
+| reinforcement_learning | 101 |
+| optimization | 69 |
+| generative_models | 56 |
 | multimodal | 55 |
 | medical_ai | 18 |

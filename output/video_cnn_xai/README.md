@@ -4,10 +4,10 @@
 
 ## 📊 Overview
 
-- **Total Papers**: 300
+- **Total Papers**: 302
 - **Core Papers**: 97
-- **Strongly Related**: 203
-- **Last Updated**: 2026-12-24 03:53:17
+- **Strongly Related**: 205
+- **Last Updated**: 2026-12-25 03:38:36
 
 ## 🔥 Latest Core Papers
 
@@ -37,7 +37,7 @@
 ## 📅 Browse by Year
 
 <details>
-<summary>📅 2026 (26 papers)</summary>
+<summary>📅 2026 (28 papers)</summary>
 
 | Tag | Title | Summary | Score |
 |------|------|------|------|
@@ -45,6 +45,7 @@
 | 🔥 | [Video Understanding: From Geometry and Semantics t](http://arxiv.org/abs/2603.17840v1) | Video understanding aims to enable models to perceive, reason about, a | 4.3 |
 | 🔥 | [Video-Oasis: Rethinking Evaluation of Video Unders](http://arxiv.org/abs/2603.29616v2) | The inherent complexity of video understanding makes it difficult to d | 4.3 |
 | 📎 | [3D-RFT: Reinforcement Fine-Tuning for Video-based ](http://arxiv.org/abs/2603.04976v2) | Reinforcement Learning with Verifiable Rewards ( RLVR ) has emerged as | 3.97 |
+| 📎 | [Video Editing is a Coding Problem: Editing Videos ](http://arxiv.org/abs/2612.39604v1) | Instruction-guided video editing requires modifying target content whi | 3.97 |
 | 📎 | [Malware Classification using Diluted Convolutional](http://arxiv.org/abs/2601.09933v1) | Android malware has become an increasingly critical threat to organiza | 3.7 |
 | 📎 | [EvoGround: Self-Evolving Video Agents for Video Te](http://arxiv.org/abs/2605.13803v1) | Video temporal grounding (VTG) takes an untrimmed video and a natural- | 3.6 |
 | 📎 | [Grounding with Confidence: Controllable Generative](http://arxiv.org/abs/2609.39883v4) | Video temporal grounding supports applications such as video search, c | 3.6 |
@@ -53,6 +54,7 @@
 | 📎 | [Causal Physics Steering in Video World Models via ](http://arxiv.org/abs/2605.24322v1) | Video world models learn representations of physical dynamics, but con | 3.3 |
 | 📎 | [Compositional Context Fine-Tuning Vision-Language ](http://arxiv.org/abs/2607.10797v1) | Assembly action understanding is a key enabler for effective human-rob | 3.3 |
 | 📎 | [Interior interpretability with attention rollout: ](http://arxiv.org/abs/2607.22367v1) | Feature-attribution methods assign scores relating input variables to  | 3.3 |
+| 📎 | [OR-Action: Multi-Role Video Understanding with Fin](http://arxiv.org/abs/2606.13332v2) | Fine-grained understanding of operating room (OR) activity could enabl | 3.3 |
 | 📎 | [Applied Explainability for Large Language Models: ](http://arxiv.org/abs/2604.15371v1) | Large language models (LLMs) achieve strong performance across many na | 3.1 |
 | 📎 | [HuC-VideoMAE: Human-Centric Video Masked Autoencod](http://arxiv.org/abs/2610.08433v1) | Modern action recognition models rely on video transformers pretrained | 3.1 |
 | 📎 | [The Explainability Illusion: Must ViTs Exhibit Pat](http://arxiv.org/abs/2610.25289v1) | Transformers are widely assumed to exhibit token-decoding explainabili | 3.1 |
