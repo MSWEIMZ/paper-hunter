@@ -4,10 +4,10 @@
 
 ## 📊 Overview
 
-- **Total Papers**: 302
+- **Total Papers**: 304
 - **Core Papers**: 97
-- **Strongly Related**: 205
-- **Last Updated**: 2026-12-28 03:40:18
+- **Strongly Related**: 207
+- **Last Updated**: 2026-12-29 05:06:35
 
 ## 🔥 Latest Core Papers
 
@@ -37,7 +37,7 @@
 ## 📅 Browse by Year
 
 <details>
-<summary>📅 2026 (28 papers)</summary>
+<summary>📅 2026 (30 papers)</summary>
 
 | Tag | Title | Summary | Score |
 |------|------|------|------|
@@ -46,6 +46,7 @@
 | 🔥 | [Video-Oasis: Rethinking Evaluation of Video Unders](http://arxiv.org/abs/2603.29616v2) | The inherent complexity of video understanding makes it difficult to d | 4.3 |
 | 📎 | [3D-RFT: Reinforcement Fine-Tuning for Video-based ](http://arxiv.org/abs/2603.04976v2) | Reinforcement Learning with Verifiable Rewards ( RLVR ) has emerged as | 3.97 |
 | 📎 | [Video Editing is a Coding Problem: Editing Videos ](http://arxiv.org/abs/2612.39604v1) | Instruction-guided video editing requires modifying target content whi | 3.97 |
+| 📎 | [Beyond Top-K: Adaptive Spatiotemporal Summaries fo](http://arxiv.org/abs/2612.43154v1) | Extending a 640 x 384 video from one minute to two increases the numbe | 3.9 |
 | 📎 | [Malware Classification using Diluted Convolutional](http://arxiv.org/abs/2601.09933v1) | Android malware has become an increasingly critical threat to organiza | 3.7 |
 | 📎 | [EvoGround: Self-Evolving Video Agents for Video Te](http://arxiv.org/abs/2605.13803v1) | Video temporal grounding (VTG) takes an untrimmed video and a natural- | 3.6 |
 | 📎 | [Grounding with Confidence: Controllable Generative](http://arxiv.org/abs/2609.39883v4) | Video temporal grounding supports applications such as video search, c | 3.6 |
@@ -60,6 +61,7 @@
 | 📎 | [The Explainability Illusion: Must ViTs Exhibit Pat](http://arxiv.org/abs/2610.25289v1) | Transformers are widely assumed to exhibit token-decoding explainabili | 3.1 |
 | 📎 | [Video Prediction Policy 2: Predict Better, Act Bet](http://arxiv.org/abs/2610.10270v4) | World action models (WAMs) have emerged as an important class of gener | 3.1 |
 | 📎 | [Multimodal Concept Bottleneck Models](http://arxiv.org/abs/2606.19882v1) | Concept Bottleneck Models (CBMs) enhance the interpretability of deep  | 3.0 |
+| 📎 | [FakeVLA: A Probe for Analyzing Visual Representati](http://arxiv.org/abs/2612.42822v1) | Frozen vision encoders are commonly evaluated through downstream probe | 3.0 |
 | 📎 | [GEM-4D: Geometry-Enhanced Video World Models for R](http://arxiv.org/abs/2605.22882v4) | Video world models can generate realistic futures from a single instru | 2.8 |
 | 📎 | [Instruction-Based Video Editing by Repurposing an ](http://arxiv.org/abs/2608.14790v3) | Instruction-based video editing is commonly built on video-pretrained  | 2.8 |
 | 📎 | [Do New Attention Mechanisms Actually Fix Attention](http://arxiv.org/abs/2609.08574v2) | Long context language models now advertise windows of one million toke | 2.63 |
