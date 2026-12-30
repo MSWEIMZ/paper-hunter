@@ -40,45 +40,45 @@
 - [EvoGround: Self-Evolving Video Agents for Video Temporal Gro](http://arxiv.org/abs/2605.13803v1)
 - ... 还有 118 篇
 
-## Interpretability (可解释性) - 118 篇
+## Interpretability (可解释性) - 119 篇
 > 模型可解释性与可视化
 
 - [Beyond Top-K: Adaptive Spatiotemporal Summaries for Long-Vid](http://arxiv.org/abs/2612.43154v1)
+- [Classifying Heads by Stability over Long Rollouts: Training-](http://arxiv.org/abs/2612.46189v1)
 - [SuperClip Pyramid for Video Temporal Grounding](http://arxiv.org/abs/2610.26925v1)
 - [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1)
 - [Interior interpretability with attention rollout: contractio](http://arxiv.org/abs/2607.22367v1)
-- [OR-Action: Multi-Role Video Understanding with Fine-Grained ](http://arxiv.org/abs/2606.13332v2)
-- ... 还有 113 篇
+- ... 还有 114 篇
 
-## Reinforcement Learning (强化学习) - 101 篇
+## Reinforcement Learning (强化学习) - 102 篇
 > 强化学习相关
 
 - [Video Understanding: From Geometry and Semantics to Unified ](http://arxiv.org/abs/2603.17840v1)
 - [Video-Oasis: Rethinking Evaluation of Video Understanding](http://arxiv.org/abs/2603.29616v2)
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
 - [Video Editing is a Coding Problem: Editing Videos via 3D Sce](http://arxiv.org/abs/2612.39604v1)
-- [Malware Classification using Diluted Convolutional Neural Ne](http://arxiv.org/abs/2601.09933v1)
-- ... 还有 96 篇
+- [Classifying Heads by Stability over Long Rollouts: Training-](http://arxiv.org/abs/2612.46189v1)
+- ... 还有 97 篇
 
-## Optimization (优化) - 69 篇
+## Optimization (优化) - 70 篇
 > 模型优化、压缩、加速
 
 - [3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene U](http://arxiv.org/abs/2603.04976v2)
+- [Classifying Heads by Stability over Long Rollouts: Training-](http://arxiv.org/abs/2612.46189v1)
 - [Grounding with Confidence: Controllable Generative Video Tem](http://arxiv.org/abs/2609.39883v4)
 - [Compositional Context Fine-Tuning Vision-Language Model for ](http://arxiv.org/abs/2607.10797v1)
 - [Interior interpretability with attention rollout: contractio](http://arxiv.org/abs/2607.22367v1)
-- [OR-Action: Multi-Role Video Understanding with Fine-Grained ](http://arxiv.org/abs/2606.13332v2)
-- ... 还有 64 篇
+- ... 还有 65 篇
 
-## Generative Models (生成模型) - 56 篇
+## Generative Models (生成模型) - 57 篇
 > 生成对抗网络、变分自编码器、扩散模型等
 
 - [Video Understanding: From Geometry and Semantics to Unified ](http://arxiv.org/abs/2603.17840v1)
 - [Video Editing is a Coding Problem: Editing Videos via 3D Sce](http://arxiv.org/abs/2612.39604v1)
+- [Classifying Heads by Stability over Long Rollouts: Training-](http://arxiv.org/abs/2612.46189v1)
 - [Malware Classification using Diluted Convolutional Neural Ne](http://arxiv.org/abs/2601.09933v1)
 - [Grounding with Confidence: Controllable Generative Video Tem](http://arxiv.org/abs/2609.39883v4)
-- [Interior interpretability with attention rollout: contractio](http://arxiv.org/abs/2607.22367v1)
-- ... 还有 51 篇
+- ... 还有 52 篇
 
 ## Multimodal (多模态) - 56 篇
 > 多模态学习
